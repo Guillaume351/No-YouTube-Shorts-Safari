@@ -68,6 +68,18 @@ To enable the extension:
 
 [Explore the three-extension bundle](https://apps.apple.com/app-bundle/id1878643524): No Shorts for YouTube, No Reel For Instagram and No Algorithm For X. Check each app’s device compatibility and your price on the App Store. BrowseKind Plus is a separate product, not included in this bundle.
 
+## Guides
+
+- [How to block YouTube Shorts on iPhone](https://www.guillaumeclaverie.com/guides/block-youtube-shorts-iphone): the options on iPhone and iPad, compared, including what the YouTube app's own Shorts settings do and don't do.
+- [Stop doomscrolling without quitting social media](https://www.guillaumeclaverie.com/guides/stop-doomscrolling-app)
+- [All guides](https://www.guillaumeclaverie.com/guides)
+
+## YouTube, Instagram and X without Shorts or Reels, outside Safari
+
+[BrowseKind](https://www.guillaumeclaverie.com/apps/browsekind) is a separate focused browser for **iPhone and Android**, free to download with an optional Plus subscription. It opens YouTube, Instagram and X without Shorts, Reels or endless feeds, while messages, search and subscriptions keep working. It is not included in No Shorts or the bundle.
+
+[BrowseKind on the App Store](https://apps.apple.com/app/apple-store/id6796664167?pt=118619543&ct=no-shorts-github-202612&mt=8) · [BrowseKind on Google Play](https://play.google.com/store/apps/details?id=com.guillaumeclaverie.browsekind.android&utm_source=github&utm_campaign=no-shorts-readme)
+
 ## Contributing
 
 Contributions are welcome! If you have suggestions for improvements or find any issues, please open an issue or submit a pull request.
