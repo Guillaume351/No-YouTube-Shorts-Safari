@@ -1,7 +1,7 @@
 {
     "extension_name": {
-        "message": "No Shorts : Blocker for YouTube",
-        "description": "Extension name shown in Safari. Keep it identical in every locale."
+        "message": "No Shorts（YouTube用）",
+        "description": "Extension name shown in Safari. Use the localized compatibility name."
     },
     "extension_description": {
         "message": "SafariでYouTubeサイトのShortsを非表示にします。",

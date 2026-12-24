@@ -1,14 +1,14 @@
 {
     "extension_name": {
-        "message": "No Shorts : Blocker for YouTube",
-        "description": "Extension name shown in Safari. Keep it identical in every locale."
+        "message": "No Shorts YouTubea varten",
+        "description": "Extension name shown in Safari. Use the localized compatibility name."
     },
     "extension_description": {
         "message": "Piilottaa Shorts-videot YouTube-sivustolla Safarissa.",
         "description": "Extension description shown in Safari settings."
     },
     "popup_subtitle": {
-        "message": "YouTube-esto",
+        "message": "YouTubea varten",
         "description": "Subtitle under the popup title."
     },
     "popup_description": {

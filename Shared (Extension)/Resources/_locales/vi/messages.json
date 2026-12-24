@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "No Shorts cho YouTube",
+        "description": "Localized compatibility name shown in Safari."
+    },
+    "popup_subtitle": {
+        "message": "Trình chặn cho YouTube",
+        "description": "Subtitle under the popup title."
+    }
+}

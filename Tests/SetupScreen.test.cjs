@@ -74,6 +74,8 @@ test("every supported language has website-scoped steps and an explicitly illust
     select.value = lang;
     select.dispatchEvent(new window.Event("change"));
     const instructions = document.querySelector('[data-i18n="iosInstructions"]');
+    const messages = require(path.join(root, "Shared (Extension)/Resources/_locales", lang, "messages.json"));
+    assert.ok(instructions.textContent.includes(messages.extension_name.message), lang);
     assert.equal(instructions.querySelectorAll("li").length, 3, lang);
     assert.match(instructions.textContent, /youtube\.com/);
     assert.match(instructions.textContent, /→/);
@@ -91,7 +93,9 @@ test("setup shortcuts still send native actions and the optional video is not pr
   const { document, messages } = screen();
   for (const id of ["open-ios-settings", "open-youtube", "open-bundle"]) document.getElementById(id).click();
   assert.deepEqual(messages, ["open-ios-settings", "open-youtube", "open-bundle"]);
-  assert.equal(document.querySelector("video").preload, "none");
+  const video = document.querySelector("video");
+  assert.equal(video.preload, "none");
+  assert.equal(video.src, "https://nextcloud.d1.guillaumeclaverie.com/s/xWa7SHes2orZDsa/download");
   assert.equal(document.querySelector("details.video-guide").open, false);
   assert.ok(document.querySelector("details.safari-preview > summary"));
   const ids = [...document.querySelectorAll("[id]")].map(element => element.id);
@@ -120,5 +124,39 @@ test("No Reel card names No Reel, links the bundle, and every language translate
       assert.ok(text.trim() && text !== english[key], `${lang}: ${key}`);
     }
     assert.doesNotMatch(promo.textContent, /BrowseKind/);
+  }
+});
+
+test("greyed-out switch help explains Screen Time, stays closed, and every language translates it", () => {
+  const { window, document } = screen();
+  const help = document.getElementById("greyed-help");
+  assert.ok(help.classList.contains("platform-ios"));
+  assert.equal(help.open, false);
+  assert.match(help.textContent, /Screen Time/);
+  assert.match(help.textContent, /Content & Privacy Restrictions/);
+  assert.match(help.textContent, /No Shorts/);
+  const select = document.getElementById("language-selector");
+  const english = {};
+  for (const key of ["iosGreyedTitle", "iosGreyedHelp"]) english[key] = document.querySelector(`[data-i18n="${key}"]`).textContent;
+  for (const lang of ["fr", "es", "it", "de", "ru", "ar", "ja", "nl", "tr", "pl", "sv", "da", "nb", "fi"]) {
+    select.value = lang;
+    select.dispatchEvent(new window.Event("change"));
+    for (const key of Object.keys(english)) {
+      const text = document.querySelector(`[data-i18n="${key}"]`).textContent;
+      assert.ok(text.trim() && text !== english[key], `${lang}: ${key}`);
+    }
+    assert.match(help.textContent, /No Shorts/);
+  }
+});
+
+test("Safari and the app share a localized compatibility title", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, "Shared (App)/InfoPlist.xcstrings"), "utf8"));
+  const names = catalog.strings.CFBundleDisplayName.localizations;
+  const aliases = { "pt-BR": "pt", "zh-Hans": "zh_CN", "zh-Hant": "zh_TW" };
+  for (const [lang, { stringUnit }] of Object.entries(names)) {
+    const locale = aliases[lang] || lang;
+    const messages = require(path.join(root, "Shared (Extension)/Resources/_locales", locale, "messages.json"));
+    assert.equal(messages.extension_name.message, stringUnit.value, lang);
+    assert.ok(stringUnit.value.includes("No Shorts") && stringUnit.value.includes("YouTube"), lang);
   }
 });
