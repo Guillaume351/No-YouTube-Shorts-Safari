@@ -30,6 +30,15 @@ const translations = {
     `,
     iosVideoLabel: "Watch the step-by-step setup video:",
     iosButton: "Open Safari Settings",
+    iosGreyedTitle: "Switch greyed out or can’t be turned on?",
+    iosGreyedHelp: `
+      <p>Screen Time is usually blocking Safari extensions. Ask whoever manages Screen Time to:</p>
+      <ol>
+        <li>Open <b>Settings → Screen Time → Content &amp; Privacy Restrictions</b> and turn it off for a moment. If you manage a child’s device, select the child under <b>Family</b> first.</li>
+        <li>Turn on <b>No Shorts</b> in Safari extensions (steps above).</li>
+        <li>Turn <b>Content &amp; Privacy Restrictions</b> back on. The extension stays on.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Enable No Shorts: Blocker for YouTube on Mac</strong>
@@ -105,6 +114,15 @@ const translations = {
     `,
     iosVideoLabel: "Regardez la vidéo d’installation pas à pas&nbsp;:",
     iosButton: "Ouvrir les réglages de Safari",
+    iosGreyedTitle: "Interrupteur grisé ou impossible à activer ?",
+    iosGreyedHelp: `
+      <p>C’est généralement Temps d’écran qui bloque les extensions Safari. Demandez à la personne qui gère Temps d’écran de :</p>
+      <ol>
+        <li>Ouvrir <b>Réglages → Temps d’écran → Restrictions relatives au contenu et à la confidentialité</b> et les désactiver un instant. Pour l’appareil d’un enfant, sélectionner d’abord l’enfant sous <b>Famille</b>.</li>
+        <li>Activer <b>No Shorts</b> dans les extensions Safari (étapes ci-dessus).</li>
+        <li>Réactiver les <b>Restrictions relatives au contenu et à la confidentialité</b>. L’extension reste activée.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Activer No Shorts: Blocker for YouTube sur Mac</strong>
@@ -180,6 +198,15 @@ const translations = {
     `,
     iosVideoLabel: "Mira el vídeo de configuración paso a paso:",
     iosButton: "Abrir los ajustes de Safari",
+    iosGreyedTitle: "¿El interruptor está atenuado o no se activa?",
+    iosGreyedHelp: `
+      <p>Normalmente es Tiempo de uso el que bloquea las extensiones de Safari. Pide a quien gestiona Tiempo de uso que:</p>
+      <ol>
+        <li>Abra <b>Ajustes → Tiempo de uso → Restricciones de contenido y privacidad</b> y las desactive un momento. En el dispositivo de un niño, primero debe seleccionar al niño en <b>Familia</b>.</li>
+        <li>Active <b>No Shorts</b> en las extensiones de Safari (pasos de arriba).</li>
+        <li>Vuelva a activar <b>Restricciones de contenido y privacidad</b>. La extensión sigue activada.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Activa No Shorts: Blocker for YouTube en Mac</strong>
@@ -255,6 +282,15 @@ const translations = {
     `,
     iosVideoLabel: "Guarda il video di configurazione passo dopo passo:",
     iosButton: "Apri le impostazioni di Safari",
+    iosGreyedTitle: "Interruttore grigio o impossibile da attivare?",
+    iosGreyedHelp: `
+      <p>Di solito è Tempo di utilizzo a bloccare le estensioni di Safari. Chiedi a chi gestisce Tempo di utilizzo di:</p>
+      <ol>
+        <li>Aprire <b>Impostazioni → Tempo di utilizzo → Restrizioni contenuti e privacy</b> e disattivarle per un momento. Per il dispositivo di un bambino, selezionare prima il bambino in <b>In famiglia</b>.</li>
+        <li>Attivare <b>No Shorts</b> nelle estensioni di Safari (passaggi sopra).</li>
+        <li>Riattivare <b>Restrizioni contenuti e privacy</b>. L’estensione resta attiva.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Attiva No Shorts: Blocker for YouTube su Mac</strong>
@@ -330,6 +366,15 @@ const translations = {
     `,
     iosVideoLabel: "Sieh dir das Schritt-für-Schritt-Video zur Einrichtung an:",
     iosButton: "Safari-Einstellungen öffnen",
+    iosGreyedTitle: "Schalter grau oder lässt sich nicht aktivieren?",
+    iosGreyedHelp: `
+      <p>Meist blockiert die Bildschirmzeit Safari-Erweiterungen. Bitte die Person, die die Bildschirmzeit verwaltet:</p>
+      <ol>
+        <li><b>Einstellungen → Bildschirmzeit → Inhalts- &amp; Datenschutzbeschränkungen</b> öffnen und kurz deaktivieren. Beim Gerät eines Kindes zuerst das Kind unter <b>Familie</b> auswählen.</li>
+        <li><b>No Shorts</b> in den Safari-Erweiterungen aktivieren (Schritte oben).</li>
+        <li><b>Inhalts- &amp; Datenschutzbeschränkungen</b> wieder aktivieren. Die Erweiterung bleibt eingeschaltet.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>No Shorts: Blocker for YouTube auf dem Mac aktivieren</strong>
@@ -405,6 +450,15 @@ const translations = {
     `,
     iosVideoLabel: "Посмотрите пошаговое видео по настройке:",
     iosButton: "Открыть настройки Safari",
+    iosGreyedTitle: "Переключатель серый или не включается?",
+    iosGreyedHelp: `
+      <p>Обычно расширения Safari блокирует «Экранное время». Попросите того, кто им управляет:</p>
+      <ol>
+        <li>Открыть <b>Настройки → Экранное время → Контент и конфиденциальность</b> и ненадолго выключить ограничения. Для устройства ребёнка сначала выбрать ребёнка в разделе <b>Семья</b>.</li>
+        <li>Включить <b>No Shorts</b> в расширениях Safari (шаги выше).</li>
+        <li>Снова включить <b>Контент и конфиденциальность</b>. Расширение останется включённым.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Включите No Shorts: Blocker for YouTube на Mac</strong>
@@ -480,6 +534,15 @@ const translations = {
     `,
     iosVideoLabel: "شاهد فيديو شرح الإعداد خطوة بخطوة:",
     iosButton: "فتح إعدادات Safari",
+    iosGreyedTitle: "هل المفتاح باهت أو لا يمكن تشغيله؟",
+    iosGreyedHelp: `
+      <p>غالبًا ما تحظر «مدة استخدام الجهاز» ملحقات Safari. اطلب من الشخص الذي يدير مدة استخدام الجهاز أن:</p>
+      <ol>
+        <li>يفتح <b>الإعدادات ← مدة استخدام الجهاز ← قيود المحتوى والخصوصية</b> ويوقفها لحظة. على جهاز طفل، يختار الطفل أولًا ضمن <b>العائلة</b>.</li>
+        <li>يشغّل <b>No Shorts</b> في ملحقات Safari (الخطوات أعلاه).</li>
+        <li>يعيد تشغيل <b>قيود المحتوى والخصوصية</b>. يبقى الملحق مفعّلًا.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>تفعيل No Shorts: Blocker for YouTube على Mac</strong>
@@ -555,6 +618,15 @@ const translations = {
     `,
     iosVideoLabel: "設定手順の動画を見る：",
     iosButton: "Safariの設定を開く",
+    iosGreyedTitle: "スイッチがグレーで、オンにできない場合",
+    iosGreyedHelp: `
+      <p>多くの場合、スクリーンタイムが Safari 機能拡張をブロックしています。スクリーンタイムを管理している人に次の操作を依頼してください：</p>
+      <ol>
+        <li><b>設定 → スクリーンタイム → コンテンツとプライバシーの制限</b> を開き、一時的にオフにします。お子さまのデバイスの場合は、先に<b>ファミリー</b>でお子さまを選択します。</li>
+        <li>Safari 機能拡張で <b>No Shorts</b> をオンにします（上の手順）。</li>
+        <li><b>コンテンツとプライバシーの制限</b> を再びオンにします。機能拡張はオンのままです。</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>MacでNo Shorts: Blocker for YouTubeを有効にする</strong>
@@ -630,6 +702,15 @@ const translations = {
     `,
     iosVideoLabel: "Bekijk de installatievideo stap voor stap:",
     iosButton: "Open Safari-instellingen",
+    iosGreyedTitle: "Schakelaar grijs of niet aan te zetten?",
+    iosGreyedHelp: `
+      <p>Meestal blokkeert Schermtijd Safari-extensies. Vraag degene die Schermtijd beheert om:</p>
+      <ol>
+        <li><b>Instellingen → Schermtijd → Beperkingen voor inhoud en privacy</b> te openen en even uit te zetten. Kies bij het apparaat van een kind eerst het kind onder <b>Gezin</b>.</li>
+        <li><b>No Shorts</b> aan te zetten bij de Safari-extensies (stappen hierboven).</li>
+        <li><b>Beperkingen voor inhoud en privacy</b> weer aan te zetten. De extensie blijft aan.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>No Shorts: Blocker for YouTube inschakelen op de Mac</strong>
@@ -705,6 +786,15 @@ const translations = {
     `,
     iosVideoLabel: "Adım adım kurulum videosunu izleyin:",
     iosButton: "Safari Ayarlarını Aç",
+    iosGreyedTitle: "Anahtar gri mi veya açılmıyor mu?",
+    iosGreyedHelp: `
+      <p>Safari uzantılarını genellikle Ekran Süresi engeller. Ekran Süresi’ni yöneten kişiden şunları isteyin:</p>
+      <ol>
+        <li><b>Ayarlar → Ekran Süresi → İçerik ve Gizlilik Kısıtlamaları</b>’nı açıp kısa bir süre kapatması. Çocuğun aygıtı için önce <b>Aile</b> bölümünden çocuğu seçmesi.</li>
+        <li>Safari uzantılarında <b>No Shorts</b>’ı açması (yukarıdaki adımlar).</li>
+        <li><b>İçerik ve Gizlilik Kısıtlamaları</b>’nı yeniden açması. Uzantı açık kalır.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Mac’te No Shorts: Blocker for YouTube uzantısını etkinleştirin</strong>
@@ -780,6 +870,15 @@ const translations = {
     `,
     iosVideoLabel: "Obejrzyj film z instrukcją krok po kroku:",
     iosButton: "Otwórz ustawienia Safari",
+    iosGreyedTitle: "Przełącznik jest szary lub nie da się go włączyć?",
+    iosGreyedHelp: `
+      <p>Zwykle rozszerzenia Safari blokuje Czas przed ekranem. Poproś osobę, która nim zarządza, aby:</p>
+      <ol>
+        <li>Otworzyła <b>Ustawienia → Czas przed ekranem → Ograniczenia treści i prywatności</b> i na chwilę je wyłączyła. W przypadku urządzenia dziecka najpierw wybrała dziecko w sekcji <b>Rodzina</b>.</li>
+        <li>Włączyła <b>No Shorts</b> w rozszerzeniach Safari (kroki powyżej).</li>
+        <li>Ponownie włączyła <b>Ograniczenia treści i prywatności</b>. Rozszerzenie pozostanie włączone.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Włącz No Shorts: Blocker for YouTube na Macu</strong>
@@ -855,6 +954,15 @@ const translations = {
     `,
     iosVideoLabel: "Se installationsvideon steg för steg:",
     iosButton: "Öppna Safari-inställningar",
+    iosGreyedTitle: "Är reglaget grått eller går inte att slå på?",
+    iosGreyedHelp: `
+      <p>Oftast är det Skärmtid som blockerar Safari-tillägg. Be den som hanterar Skärmtid att:</p>
+      <ol>
+        <li>Öppna <b>Inställningar → Skärmtid → Innehålls- och integritetsbegränsningar</b> och stänga av dem en stund. För ett barns enhet väljer du först barnet under <b>Familj</b>.</li>
+        <li>Slå på <b>No Shorts</b> bland Safari-tilläggen (stegen ovan).</li>
+        <li>Slå på <b>Innehålls- och integritetsbegränsningar</b> igen. Tillägget förblir på.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Aktivera No Shorts: Blocker for YouTube på Mac</strong>
@@ -930,6 +1038,15 @@ const translations = {
     `,
     iosVideoLabel: "Se installationsvideoen trin for trin:",
     iosButton: "Åbn Safari-indstillinger",
+    iosGreyedTitle: "Er kontakten grå eller kan ikke slås til?",
+    iosGreyedHelp: `
+      <p>Som regel er det Skærmtid, der blokerer Safari-udvidelser. Bed den, der administrerer Skærmtid, om at:</p>
+      <ol>
+        <li>Åbne <b>Indstillinger → Skærmtid → Indholds- og anonymitetsbegrænsninger</b> og slå dem fra et øjeblik. For et barns enhed vælges barnet først under <b>Familie</b>.</li>
+        <li>Slå <b>No Shorts</b> til under Safari-udvidelser (trinene ovenfor).</li>
+        <li>Slå <b>Indholds- og anonymitetsbegrænsninger</b> til igen. Udvidelsen forbliver slået til.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Slå No Shorts: Blocker for YouTube til på Mac</strong>
@@ -1005,6 +1122,15 @@ const translations = {
     `,
     iosVideoLabel: "Se installasjonsvideoen trinn for trinn:",
     iosButton: "Åpne Safari-innstillinger",
+    iosGreyedTitle: "Er bryteren grå eller kan ikke slås på?",
+    iosGreyedHelp: `
+      <p>Som regel er det Skjermtid som blokkerer Safari-utvidelser. Be den som administrerer Skjermtid om å:</p>
+      <ol>
+        <li>Åpne <b>Innstillinger → Skjermtid → Innholds- og personvernbegrensninger</b> og slå dem av en liten stund. For et barns enhet velger du først barnet under <b>Familie</b>.</li>
+        <li>Slå på <b>No Shorts</b> under Safari-utvidelser (trinnene over).</li>
+        <li>Slå på <b>Innholds- og personvernbegrensninger</b> igjen. Utvidelsen forblir på.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Slå på No Shorts: Blocker for YouTube på Mac</strong>
@@ -1080,6 +1206,15 @@ const translations = {
     `,
     iosVideoLabel: "Katso asennusvideo vaihe vaiheelta:",
     iosButton: "Avaa Safarin asetukset",
+    iosGreyedTitle: "Onko kytkin harmaa tai ei käänny päälle?",
+    iosGreyedHelp: `
+      <p>Yleensä Ruutuaika estää Safari-laajennukset. Pyydä Ruutuaikaa hallinnoivaa henkilöä:</p>
+      <ol>
+        <li>Avaamaan <b>Asetukset → Ruutuaika → Sisältö- ja tietosuojarajoitukset</b> ja poistamaan ne hetkeksi käytöstä. Lapsen laitteessa valitaan ensin lapsi kohdasta <b>Perhe</b>.</li>
+        <li>Laittamaan <b>No Shorts</b> päälle Safari-laajennuksissa (yllä olevat vaiheet).</li>
+        <li>Ottamaan <b>Sisältö- ja tietosuojarajoitukset</b> taas käyttöön. Laajennus pysyy päällä.</li>
+      </ol>
+    `,
     macUnknown: {
       preferences: `
         <strong>Ota No Shorts: Blocker for YouTube käyttöön Macissa</strong>
