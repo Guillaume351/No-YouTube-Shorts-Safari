@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "YouTube용 No Shorts",
+        "description": "Localized compatibility name shown in Safari."
+    },
+    "popup_subtitle": {
+        "message": "YouTube용 차단기",
+        "description": "Subtitle under the popup title."
+    }
+}

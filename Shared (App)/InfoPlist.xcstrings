@@ -2,109 +2,265 @@
   "sourceLanguage" : "en",
   "strings" : {
     "CFBundleDisplayName" : {
-      "comment" : "Home Screen / Dock name. Kept identical in every language so it matches the extension name used in the setup steps.",
+      "comment" : "Compatibility name shown in Safari and setup.",
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts لـ YouTube"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts pro YouTube"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts til YouTube"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts für YouTube"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts for YouTube"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts para YouTube"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts YouTubea varten"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts pour YouTube"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts per YouTube"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts（YouTube用）"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "YouTube용 No Shorts"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts for YouTube"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts voor YouTube"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts do YouTube"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts para YouTube"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts для YouTube"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "No Shorts för YouTube"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No Shorts : Blocker for YouTube"
+            "value" : "YouTube için No Shorts"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts cho YouTube"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts（适用于 YouTube）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts（適用於 YouTube）"
           }
         }
       }
     },
     "CFBundleName" : {
-      "comment" : "Bundle name",
-      "extractionState" : "extracted_with_value",
+      "comment" : "Short product name.",
+      "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
         "en" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No Youtube Shorts"
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No Shorts"
           }
         }
       }

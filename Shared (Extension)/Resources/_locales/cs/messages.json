@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "No Shorts pro YouTube",
+        "description": "Localized compatibility name shown in Safari."
+    },
+    "popup_subtitle": {
+        "message": "Blokátor pro YouTube",
+        "description": "Subtitle under the popup title."
+    }
+}

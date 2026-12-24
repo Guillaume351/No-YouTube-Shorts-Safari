@@ -74,6 +74,8 @@ test("every supported language has website-scoped steps and an explicitly illust
     select.value = lang;
     select.dispatchEvent(new window.Event("change"));
     const instructions = document.querySelector('[data-i18n="iosInstructions"]');
+    const messages = require(path.join(root, "Shared (Extension)/Resources/_locales", lang, "messages.json"));
+    assert.ok(instructions.textContent.includes(messages.extension_name.message), lang);
     assert.equal(instructions.querySelectorAll("li").length, 3, lang);
     assert.match(instructions.textContent, /youtube\.com/);
     assert.match(instructions.textContent, /→/);
@@ -144,5 +146,17 @@ test("greyed-out switch help explains Screen Time, stays closed, and every langu
       assert.ok(text.trim() && text !== english[key], `${lang}: ${key}`);
     }
     assert.match(help.textContent, /No Shorts/);
+  }
+});
+
+test("Safari and the app share a localized compatibility title", () => {
+  const catalog = JSON.parse(fs.readFileSync(path.join(root, "Shared (App)/InfoPlist.xcstrings"), "utf8"));
+  const names = catalog.strings.CFBundleDisplayName.localizations;
+  const aliases = { "pt-BR": "pt", "zh-Hans": "zh_CN", "zh-Hant": "zh_TW" };
+  for (const [lang, { stringUnit }] of Object.entries(names)) {
+    const locale = aliases[lang] || lang;
+    const messages = require(path.join(root, "Shared (Extension)/Resources/_locales", locale, "messages.json"));
+    assert.equal(messages.extension_name.message, stringUnit.value, lang);
+    assert.ok(stringUnit.value.includes("No Shorts") && stringUnit.value.includes("YouTube"), lang);
   }
 });

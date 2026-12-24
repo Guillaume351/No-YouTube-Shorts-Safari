@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "No Shorts（适用于 YouTube）",
+        "description": "Localized compatibility name shown in Safari."
+    },
+    "popup_subtitle": {
+        "message": "适用于 YouTube",
+        "description": "Subtitle under the popup title."
+    }
+}

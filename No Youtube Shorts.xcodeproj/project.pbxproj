@@ -13,7 +13,7 @@
 		C5FFA7172B4C2FF1007C8919 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C5FFA7152B4C2FF1007C8919 /* Main.storyboard */; };
 		C5FFA7202B4C2FF2007C8919 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FFA71F2B4C2FF2007C8919 /* AppDelegate.swift */; };
 		C5FFA7232B4C2FF2007C8919 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = C5FFA7212B4C2FF2007C8919 /* Main.storyboard */; };
-		C5FFA72A2B4C2FF2007C8919 /* No Youtube Shorts Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C5FFA7292B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C5FFA72A2B4C2FF2007C8919 /* No Shorts Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C5FFA7292B4C2FF2007C8919 /* No Shorts Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C5FFA7342B4C2FF2007C8919 /* No Youtube Shorts Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C5FFA7332B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		C5FFA73A2B4C2FF2007C8919 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = C5FFA6F52B4C2FED007C8919 /* Main.html */; };
 		C5FFA73B2B4C2FF2007C8919 /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = C5FFA6F52B4C2FED007C8919 /* Main.html */; };
@@ -51,6 +51,8 @@
 		F0B003012E30000100000001 /* ExtensionActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B003002E30000100000001 /* ExtensionActivity.swift */; };
 		F0B003022E30000100000001 /* ExtensionActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B003002E30000100000001 /* ExtensionActivity.swift */; };
 		F0B004012E30000100000001 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F0B004002E30000100000001 /* InfoPlist.xcstrings */; };
+		F0B004042E30000100000001 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F0B004002E30000100000001 /* InfoPlist.xcstrings */; };
+		F0B004032E30000100000001 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F0B004002E30000100000001 /* InfoPlist.xcstrings */; };
 		F0B004022E30000100000001 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F0B004002E30000100000001 /* InfoPlist.xcstrings */; };
 		F0ADD4B82DF833C7004D23F3 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = F0ADD4B72DF833C7004D23F3 /* Icon.png */; };
 		F0ADD4B92DF833C7004D23F3 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = F0ADD4B72DF833C7004D23F3 /* Icon.png */; };
@@ -85,7 +87,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				C5FFA72A2B4C2FF2007C8919 /* No Youtube Shorts Extension.appex in Embed Foundation Extensions */,
+				C5FFA72A2B4C2FF2007C8919 /* No Shorts Extension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -120,7 +122,7 @@
 		C5FFA7042B4C2FF1007C8919 /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = popup.html; sourceTree = "<group>"; };
 		C5FFA7052B4C2FF1007C8919 /* popup.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = popup.css; sourceTree = "<group>"; };
 		C5FFA7062B4C2FF1007C8919 /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = popup.js; sourceTree = "<group>"; };
-		C5FFA70B2B4C2FF1007C8919 /* No Youtube Shorts.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "No Youtube Shorts.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5FFA70B2B4C2FF1007C8919 /* No Shorts.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "No Shorts.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		C5FFA70E2B4C2FF1007C8919 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		C5FFA7102B4C2FF1007C8919 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		C5FFA7132B4C2FF1007C8919 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -130,7 +132,7 @@
 		C5FFA71F2B4C2FF2007C8919 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		C5FFA7222B4C2FF2007C8919 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		C5FFA7242B4C2FF2007C8919 /* No Youtube Shorts.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "No Youtube Shorts.entitlements"; sourceTree = "<group>"; };
-		C5FFA7292B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "No Youtube Shorts Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C5FFA7292B4C2FF2007C8919 /* No Shorts Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "No Shorts Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		C5FFA72E2B4C2FF2007C8919 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		C5FFA7332B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "No Youtube Shorts Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 		C5FFA7382B4C2FF2007C8919 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -245,9 +247,9 @@
 		C5FFA70C2B4C2FF1007C8919 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C5FFA70B2B4C2FF1007C8919 /* No Youtube Shorts.app */,
+				C5FFA70B2B4C2FF1007C8919 /* No Shorts.app */,
 				C5FFA71D2B4C2FF2007C8919 /* No Youtube Shorts.app */,
-				C5FFA7292B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */,
+				C5FFA7292B4C2FF2007C8919 /* No Shorts Extension.appex */,
 				C5FFA7332B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */,
 			);
 			name = Products;
@@ -313,7 +315,7 @@
 			);
 			name = "No Youtube Shorts (iOS)";
 			productName = "No Youtube Shorts (iOS)";
-			productReference = C5FFA70B2B4C2FF1007C8919 /* No Youtube Shorts.app */;
+			productReference = C5FFA70B2B4C2FF1007C8919 /* No Shorts.app */;
 			productType = "com.apple.product-type.application";
 		};
 		C5FFA71C2B4C2FF2007C8919 /* No Youtube Shorts (macOS) */ = {
@@ -349,7 +351,7 @@
 			);
 			name = "No Youtube Shorts Extension (iOS)";
 			productName = "No Youtube Shorts Extension (iOS)";
-			productReference = C5FFA7292B4C2FF2007C8919 /* No Youtube Shorts Extension.appex */;
+			productReference = C5FFA7292B4C2FF2007C8919 /* No Shorts Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 		C5FFA7322B4C2FF2007C8919 /* No Youtube Shorts Extension (macOS) */ = {
@@ -476,6 +478,7 @@
 				C5FFA74A2B4C2FF2007C8919 /* images in Resources */,
 				C5FFA74C2B4C2FF2007C8919 /* manifest.json in Resources */,
 				C5FFA7482B4C2FF2007C8919 /* _locales in Resources */,
+				F0B004032E30000100000001 /* InfoPlist.xcstrings in Resources */,
 				C5FFA7502B4C2FF2007C8919 /* content.js in Resources */,
 				C5FFA7562B4C2FF2007C8919 /* popup.js in Resources */,
 			);
@@ -491,6 +494,7 @@
 				C5FFA74B2B4C2FF2007C8919 /* images in Resources */,
 				C5FFA74D2B4C2FF2007C8919 /* manifest.json in Resources */,
 				C5FFA7492B4C2FF2007C8919 /* _locales in Resources */,
+				F0B004042E30000100000001 /* InfoPlist.xcstrings in Resources */,
 				C5FFA7512B4C2FF2007C8919 /* content.js in Resources */,
 				C5FFA7572B4C2FF2007C8919 /* popup.js in Resources */,
 			);
@@ -715,10 +719,10 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CODE_SIGN_ENTITLEMENTS = "iOS (Extension)/No Youtube Shorts.entitlements";
-				CURRENT_PROJECT_VERSION = 33;
+				CURRENT_PROJECT_VERSION = 37;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "No Youtube Shorts Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -726,13 +730,13 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.2.10;
+				MARKETING_VERSION = 1.2.13;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.guillaumeclaverie.No-Youtube-Shorts.iOS-Extension";
-				PRODUCT_NAME = "No Youtube Shorts Extension";
+				PRODUCT_NAME = "No Shorts Extension";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -748,10 +752,10 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CODE_SIGN_ENTITLEMENTS = "iOS (Extension)/No Youtube Shorts.entitlements";
-				CURRENT_PROJECT_VERSION = 33;
+				CURRENT_PROJECT_VERSION = 37;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "No Youtube Shorts Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -759,13 +763,13 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				MARKETING_VERSION = 1.2.10;
+				MARKETING_VERSION = 1.2.13;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.guillaumeclaverie.No-Youtube-Shorts.iOS-Extension";
-				PRODUCT_NAME = "No Youtube Shorts Extension";
+				PRODUCT_NAME = "No Shorts Extension";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -786,10 +790,10 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CODE_SIGN_ENTITLEMENTS = "iOS (App)/No Youtube Shorts.entitlements";
-				CURRENT_PROJECT_VERSION = 33;
+				CURRENT_PROJECT_VERSION = 37;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (App)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts : Blocker for YouTube";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -801,7 +805,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.2.10;
+				MARKETING_VERSION = 1.2.13;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -809,7 +813,7 @@
 					WebKit,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.guillaumeclaverie.No-Youtube-Shorts";
-				PRODUCT_NAME = "No Youtube Shorts";
+				PRODUCT_NAME = "No Shorts";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -828,10 +832,10 @@
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CODE_SIGN_ENTITLEMENTS = "iOS (App)/No Youtube Shorts.entitlements";
-				CURRENT_PROJECT_VERSION = 33;
+				CURRENT_PROJECT_VERSION = 37;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (App)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts : Blocker for YouTube";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
@@ -843,7 +847,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.2.10;
+				MARKETING_VERSION = 1.2.13;
 				OTHER_LDFLAGS = (
 					"-framework",
 					SafariServices,
@@ -851,7 +855,7 @@
 					WebKit,
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "com.guillaumeclaverie.No-Youtube-Shorts";
-				PRODUCT_NAME = "No Youtube Shorts";
+				PRODUCT_NAME = "No Shorts";
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -873,7 +877,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "No Youtube Shorts Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -907,7 +911,7 @@
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "No Youtube Shorts Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -945,7 +949,7 @@
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts : Blocker for YouTube";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -985,7 +989,7 @@
 				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts : Blocker for YouTube";
+				INFOPLIST_KEY_CFBundleDisplayName = "No Shorts for YouTube";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;

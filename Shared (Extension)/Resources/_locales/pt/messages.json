@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "No Shorts para YouTube",
+        "description": "Localized compatibility name shown in Safari."
+    },
+    "popup_subtitle": {
+        "message": "Bloqueador para YouTube",
+        "description": "Subtitle under the popup title."
+    }
+}
